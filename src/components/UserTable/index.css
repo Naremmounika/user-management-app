@@ -1,0 +1,78 @@
+.table-container {
+  width: 95%;
+  margin: auto;
+
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+
+  border-collapse: collapse;
+
+  background: white;
+}
+
+thead {
+  background: #1976d2;
+}
+
+th {
+  color: white;
+
+  padding: 15px;
+
+  text-align: left;
+}
+
+td {
+  padding: 15px;
+
+  border-bottom: 1px solid #ddd;
+}
+
+tr:hover {
+  background: #f8f8f8;
+}
+
+.edit-btn {
+  background: #2e7d32;
+
+  color: white;
+
+  border: none;
+
+  padding: 8px 15px;
+
+  border-radius: 4px;
+
+  margin-right: 8px;
+
+  cursor: pointer;
+}
+
+.delete-btn {
+  background: #d32f2f;
+
+  color: white;
+
+  border: none;
+
+  padding: 8px 15px;
+
+  border-radius: 4px;
+
+  cursor: pointer;
+}
+
+.no-users {
+  text-align: center;
+
+  padding: 25px;
+
+  color: gray;
+}
+th {
+  cursor: pointer;
+  user-select: none;
+}

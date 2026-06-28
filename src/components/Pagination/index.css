@@ -1,0 +1,38 @@
+.pagination-container{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-top:25px;
+flex-wrap:wrap;
+gap:20px;
+}
+
+.page-size{
+display:flex;
+align-items:center;
+gap:10px;
+}
+
+.page-size select{
+padding:8px;
+}
+
+.pagination-buttons{
+display:flex;
+align-items:center;
+gap:15px;
+}
+
+.pagination-buttons button{
+padding:8px 16px;
+background:#1976d2;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+.pagination-buttons button:disabled{
+background:#bdbdbd;
+cursor:not-allowed;
+}
